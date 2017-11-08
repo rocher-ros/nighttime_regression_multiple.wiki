@@ -4,13 +4,17 @@ See the article "Primary production in Flowing waters" by Howard T. Odum for fur
 
 ## Some details
 Several implementations use the whole night period, such as the function in the R package "StreamMetabolizer", which causes weak regressions and often negative values. As an example, using that function produces this result:
+![](https://github.com/gmrocher/nighttime_regression_multiple/blob/master/k_r2_m6_normal.png)
 
 With R2 usually below 0.4, and many negative slopes which causes untrustable data. 
-This function performs the regression for a shorter period of time (4h by default), and several of them during the night, in order to capture the precise instant when the O2 concentration rises correctly. This improves vastly the results, with R2 usually higher than R2, and better relationships with predictors such as discharge.
+This function performs the regression for a shorter period of time (4h by default), and several of them during the night, in order to capture the precise instant when the O2 concentration rises correctly. This improves vastly the results, with R2 usually higher than 0.6, and better relationships with predictors such as discharge.
+![](https://github.com/gmrocher/nighttime_regression_multiple/blob/master/k_r2_m6_good.png)
 
 
 In order to visually explore the regressions, the function also makes (optionally) with the time series of O2, deltaO2, light and the regression.
+![](https://github.com/gmrocher/nighttime_regression_multiple/blob/master/2016-08-18.png)
 
 
-
+## Disclaimer
+Developed by G. Rocher-Ros (2017), for internal use at Umeå University. Any third party use is under the users' responsability. For any questions contact gerardrocher (at) gmail (dot) com
 
