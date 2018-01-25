@@ -3,7 +3,7 @@ The night time regression is a method used to calculate the gas transfer velocit
 See the article "Primary production in Flowing waters" by Howard T. Odum for further details and a full theory.
 
 ## Some details
-Several implementations use the whole night period, such as the function in the R package "StreamMetabolizer", which causes weak regressions and often negative values. As an example, using that function produces this result:
+Several implementations use the whole night period, such as the function in the R package "StreamMetabolizer" (I couldn't find the details of the function), which causes weak regressions and often negative values. As an example, using that function produces this result:
 ![](https://github.com/gmrocher/nighttime_regression_multiple/blob/master/k_r2_m6_normal.png)
 
 With R2 usually below 0.4, and many negative slopes which causes untrustable data. 
