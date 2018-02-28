@@ -7,7 +7,7 @@ Several implementations use the whole night period, such as the function in the 
 ![](https://github.com/gmrocher/nighttime_regression_multiple/blob/master/k_r2_m6_normal.png)
 
 With R2 usually below 0.4, and many negative slopes which causes untrustable data. 
-This function performs the regression for a shorter period of time (4h by default), and several of them during the night, in order to capture the precise instant when the O2 concentration rises correctly. This improves vastly the results, with R2 usually higher than 0.6, and better relationships with predictors such as discharge.
+This function performs the regression for a shorter period of time (4h by default), and several of them during the night, in order to capture the precise instant when the O2 concentration drops . This improves vastly the results, with R2 usually higher than 0.6, and better relationships with predictors such as discharge.
 ![](https://github.com/gmrocher/nighttime_regression_multiple/blob/master/k_r2_m6_good.png)
 
 
