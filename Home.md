@@ -11,7 +11,7 @@ This function performs the regression for a shorter period of time (4h by defaul
 ![](https://github.com/gmrocher/nighttime_regression_multiple/blob/master/k_r2_m6_good.png)
 
 
-In order to visually explore the regressions, the function also makes (optionally) with the time series of O2, deltaO2, light and the regression.
+In order to visually explore the regressions, the function also makes a plot (optionally) with the time series of O2, deltaO2, light and the regression.
 ![](https://github.com/gmrocher/nighttime_regression_multiple/blob/master/2016-08-18.png)
 
 
