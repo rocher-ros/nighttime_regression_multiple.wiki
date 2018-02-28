@@ -16,7 +16,8 @@ In order to visually explore the regressions, the function also makes a plot (op
 ![](https://github.com/gmrocher/nighttime_regression_multiple/blob/master/images/2016-07-11.png)
 
 Then, selecting the days with the regressions that have an R2>0.7 (or any threshold), I cross them with discharge data and obtain a decent rating curve of k vs discharge, than can be used to interpolate daily k values.
-![]https://github.com/gmrocher/nighttime_regression_multiple/blob/master/images/knight_m9.png)
+
+![](https://github.com/gmrocher/nighttime_regression_multiple/blob/master/images/knight_m9.png)
 
 
 ## Disclaimer
